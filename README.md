@@ -11,10 +11,19 @@ I'm a Computer Science student interested in software development, problem-solvi
 
 ### 🛠️ Technical Skills
 
-- **Languages:** C++, C, Python, JavaScript
-- **Machine Learning:** Scikit-learn, NumPy, Pandas, Matplotlib
-- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
-- **Core Concepts:** Data Structures & Algorithms, OOP, DBMS
+
+### 💻 Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,js,html,css,git,github,vscode" />
+</p>
+
+### 🤖 Machine Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+</p>
+
 
 ### 🎯 Current Goals
 
