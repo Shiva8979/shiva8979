@@ -25,6 +25,17 @@ I'm a Computer Science student interested in software development, problem-solvi
 </p>
 
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shiva8979&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shiva8979&layout=compact&theme=tokyonight" height="165" />
+</p>
+
+
+
 ### 🎯 Current Goals
 
 - Strengthen DSA and problem-solving.
